@@ -1,8 +1,6 @@
 # Hi, I'm Augusto
 
-I am a back-end developer from Brazil. I have built web systems with Ruby on Rails since long before AI wrote code.
-
-Now I also build my own apps for Apple platforms.
+Back-end developer, Ruby on Rails, since long before AI. Now also building apps for Mac and iPhone: Wingg and Myntt.
 
 ## Apps
 
