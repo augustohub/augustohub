@@ -1,6 +1,8 @@
 # Hi, I'm Augusto
 
-I am a software developer from Brazil. I build apps for Apple platforms, and web back ends with Ruby on Rails.
+I am a back-end developer from Brazil. I have built web systems with Ruby on Rails since long before AI wrote code: APIs, data models, background jobs, and the work that keeps them running in production.
+
+Now I also build my own apps for Apple platforms.
 
 ## Apps
 
