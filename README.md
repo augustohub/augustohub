@@ -1,7 +1,5 @@
 # Hi, I'm Augusto
 
-Back-end developer, Ruby on Rails, since long before AI. Now also building apps for Mac and iPhone: Wingg and Myntt.
-
 ## Apps
 
 - **[Wingg](https://wingg.app)**: live widgets beside your Mac's Dock. For macOS.
